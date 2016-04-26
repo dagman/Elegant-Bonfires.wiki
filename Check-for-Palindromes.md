@@ -17,5 +17,5 @@ function palindrome(str) {
   return str === copy;
 }
 
-palindrome("0_0 (: /-\ :) 0-0");
+palindrome("0_0 (: /-\ :) 0-0"); // returns true
 ```
