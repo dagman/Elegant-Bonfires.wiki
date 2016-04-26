@@ -9,6 +9,7 @@
 8. [Repeat a String Repeat a String](https://github.com/dagman/Elegant-Bonfires/wiki/Repeat-a-String-Repeat-a-String)
 9. [Truncate a String](https://github.com/dagman/Elegant-Bonfires/wiki/Truncate-a-string)
 11. [Mutations](https://github.com/dagman/Elegant-Bonfires/wiki/Mutations)
+12. [Falsey Bouncer](https://github.com/dagman/Elegant-Bonfires/wiki/Falsy-Bouncer)
 
 
 
