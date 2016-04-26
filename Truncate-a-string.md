@@ -10,10 +10,7 @@ However, if the given maximum string length `num` is less than or equal to 3, th
 
 ```
 function truncateString(str, num) {
-  if(str.length > num) {
-    str = str.slice(0, num < 3 ? num : num - 3) + '...'; 
-  }
-  return str;
+  return str.length > num ? str.slice(0, num < 3 ? num : num - 3) + '...': str;
 }
 truncateString("A-", 1); // returns 'A...'
 
