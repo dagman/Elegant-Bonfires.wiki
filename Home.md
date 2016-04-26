@@ -8,6 +8,7 @@
 7. [Confirm the Ending](https://github.com/dagman/Elegant-Bonfires/wiki/Confirm-the-Ending)
 8. [Repeat a String Repeat a String](https://github.com/dagman/Elegant-Bonfires/wiki/Repeat-a-String-Repeat-a-String)
 9. [Truncate a String](https://github.com/dagman/Elegant-Bonfires/wiki/Truncate-a-string)
+10. [Chunky Monkey](https://github.com/dagman/Elegant-Bonfires/wiki/Chunky-Monkey)
 11. [Mutations](https://github.com/dagman/Elegant-Bonfires/wiki/Mutations)
 12. [Falsey Bouncer](https://github.com/dagman/Elegant-Bonfires/wiki/Falsy-Bouncer)
 13. [Seek and Destroy](https://github.com/dagman/Elegant-Bonfires/wiki/Seek-and-Destroy)
