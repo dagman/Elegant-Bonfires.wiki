@@ -9,10 +9,11 @@
 8. [Repeat a String Repeat a String](https://github.com/dagman/Elegant-Bonfires/wiki/Repeat-a-String-Repeat-a-String)
 9. [Truncate a String](https://github.com/dagman/Elegant-Bonfires/wiki/Truncate-a-string)
 10. [Chunky Monkey](https://github.com/dagman/Elegant-Bonfires/wiki/Chunky-Monkey)
-11. [Mutations](https://github.com/dagman/Elegant-Bonfires/wiki/Mutations)
-12. [Falsey Bouncer](https://github.com/dagman/Elegant-Bonfires/wiki/Falsy-Bouncer)
-13. [Seek and Destroy](https://github.com/dagman/Elegant-Bonfires/wiki/Seek-and-Destroy)
-14. [Where Do I Belong](https://github.com/dagman/Elegant-Bonfires/wiki/Where-do-I-belong)
+11. [Slasher Flick](https://github.com/dagman/Elegant-Bonfires/wiki/Slasher-Flick)
+12. [Mutations](https://github.com/dagman/Elegant-Bonfires/wiki/Mutations)
+13. [Falsey Bouncer](https://github.com/dagman/Elegant-Bonfires/wiki/Falsy-Bouncer)
+14. [Seek and Destroy](https://github.com/dagman/Elegant-Bonfires/wiki/Seek-and-Destroy)
+15. [Where Do I Belong](https://github.com/dagman/Elegant-Bonfires/wiki/Where-do-I-belong)
 
 
 
