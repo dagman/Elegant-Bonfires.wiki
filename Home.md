@@ -7,6 +7,7 @@
 6. [Return Largest Numbers in Arrays](https://github.com/dagman/Elegant-Bonfires/wiki/Return-Largest-Numbers-in-Arrays)
 7. [Confirm the Ending](https://github.com/dagman/Elegant-Bonfires/wiki/Confirm-the-Ending)
 8. [Repeat a String Repeat a String](https://github.com/dagman/Elegant-Bonfires/wiki/Repeat-a-String-Repeat-a-String)
+9. [Truncate a String](https://github.com/dagman/Elegant-Bonfires/wiki/Truncate-a-string)
 
 
 
