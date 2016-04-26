@@ -1,3 +1,5 @@
+All solutions provided here i figured out by myself without prying other resources solutions(cos there is no sense in it).
+
 # Bonfires
 1. [Reverse a String](https://github.com/dagman/Elegant-Bonfires/wiki/Reverse-a-String)
 2. [Factorialize a Number](https://github.com/dagman/Elegant-Bonfires/wiki/Factorialize-a-Number)
