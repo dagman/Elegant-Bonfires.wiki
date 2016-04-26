@@ -10,9 +10,8 @@ However, if the given maximum string length `num` is less than or equal to 3, th
 
 ```
 function truncateString(str, num) {
-  var count = num < 3 ? num : num - 3; 
   if(str.length > num) {
-    str = str.slice(0, count) + '...'; 
+    str = str.slice(0, num < 3 ? num : num - 3) + '...'; 
   }
   return str;
 }
