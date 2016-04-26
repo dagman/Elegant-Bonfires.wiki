@@ -1,4 +1,4 @@
-All solutions provided here i figured out by myself without prying other resources solutions(cos there is no sense in it).
+![Enjoy yorself](https://www.dropbox.com/s/nhbug94r5mb248l/Gatsby.jpg?dl=1)
 
 # Bonfires
 1. [Reverse a String](https://github.com/dagman/Elegant-Bonfires/wiki/Reverse-a-String)
