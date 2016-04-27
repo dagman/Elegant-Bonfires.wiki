@@ -12,9 +12,8 @@ We'll pass strings with varying formats, such as `"racecar"`, `"RaceCar"`, and `
 
 ```
 function palindrome(str) {
-  var copy = str =  str.toLowerCase().replace(/[^a-zA-Z0-9]/g, '');
-  copy = copy.split('').reverse().join('');
-  return str === copy;
+  str =  str.toLowerCase().replace(/[^a-z0-9]/g, '');
+  return str === str.split('').reverse().join(''); 
 }
 
 palindrome("0_0 (: /-\ :) 0-0"); // returns true
