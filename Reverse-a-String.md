@@ -16,3 +16,14 @@ function reverseString(str) {
 reverseString('hello'); // returns 'olleh'
 
 ```
+
+or recursion version
+
+```
+function reverseString(str) {
+  return str.length ? str[str.length - 1] + reverseString(str.slice(0, str.length - 1)) : '';
+}
+
+reverseString('hello'); // returns 'olleh'
+
+```
